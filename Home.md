@@ -14,6 +14,5 @@ uri: "/save_concent"
 uri: "/get_id"
 {
     type: "用いたe-learningの手法",
-    measurement: "集中度の測定方法",
 }
 ```
